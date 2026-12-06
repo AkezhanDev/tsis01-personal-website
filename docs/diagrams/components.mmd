@@ -1,0 +1,29 @@
+flowchart LR
+  subgraph Pages["HTML pages (English text as default)"]
+    P1["index.html"]
+    P2["about.html"]
+    P3["work.html"]
+    P4["contact.html"]
+    P5["404.html"]
+  end
+  subgraph Data["Content and settings"]
+    TE["translations-en.js<br/>EN texts, in every page"]
+    TK["translations-ru.js, -kk.js<br/>loaded on demand"]
+    CF["config.js<br/>contact address parts"]
+  end
+  subgraph Behaviour["Behaviour"]
+    BO["boot.js<br/>pick language early"]
+    SI["site.js<br/>switch language, menu"]
+    CO["contact.js<br/>validate, build mailto"]
+  end
+  CSS["style.css<br/>layout, themes, motion"]
+  LS[("localStorage<br/>site-lang")]
+  P1 & P2 & P3 & P4 & P5 --> CSS
+  P1 & P2 & P3 & P4 & P5 --> BO --> SI
+  SI --> TE
+  SI -->|"load when chosen"| TK
+  SI -->|"write on click"| LS
+  LS -->|"read"| BO
+  P4 --> CO
+  CO --> CF
+  CO --> SI

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Contact — Akezhan Amanzhol</title>
+  <meta name="description" content="Contact Akezhan Amanzhol through a short form or on GitHub, LinkedIn and Telegram.">
+  <script src="assets/js/boot.js"></script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="32" height="32"><span>Akezhan</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-i18n="nav.menu">Menu</button>
+      <div class="menu" id="site-menu">
+        <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+          <ul class="nav-list">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="work.html" data-i18n="nav.work">Work</a></li>
+            <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">Қазақша</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="fragment" aria-hidden="true"></div>
+      <div class="container">
+        <h1 class="reveal" data-i18n="contact.h1">Contact</h1>
+        <p class="lead reveal" data-i18n="contact.intro">Write to me with this form: it opens your own e-mail app with the message ready. I do not publish my phone number or address.</p>
+      </div>
+    </header>
+    <div class="section">
+      <div class="container">
+        <form id="contact-form" class="form reveal" novalidate>
+          <div>
+            <label for="f-name" data-i18n="contact.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="error-name" aria-invalid="false">
+            <p class="error" id="error-name"></p>
+          </div>
+          <div>
+            <label for="f-email" data-i18n="contact.email">Your email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="error-email" aria-invalid="false">
+            <p class="error" id="error-email"></p>
+          </div>
+          <div>
+            <label for="f-message" data-i18n="contact.message">Message</label>
+            <textarea id="f-message" name="message" rows="6" required aria-describedby="error-message" aria-invalid="false"></textarea>
+            <p class="error" id="error-message"></p>
+          </div>
+          <div>
+            <button class="btn" type="submit" data-i18n="contact.send">Compose email</button>
+          </div>
+          <p class="status" id="contact-status" role="status"></p>
+          <p class="note" data-i18n="contact.note">Your message is not stored on this site. It travels only through your own email app.</p>
+        </form>
+        <section class="card links-card reveal" aria-labelledby="links-h">
+          <h2 id="links-h" data-i18n="contact.links.h">Elsewhere</h2>
+          <p data-i18n="contact.links.p">You can also find me here:</p>
+          <ul class="link-list">
+            <li><a href="https://github.com/AkezhanDev" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/akezhan-amanzhol" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://t.me/Akezhan897" rel="noopener noreferrer">Telegram</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.note">© 2026 Akezhan Amanzhol. Software Engineering coursework at KBTU.</p>
+      <p data-i18n="footer.privacy">Privacy: this site sets no cookies or trackers and loads nothing from other sites. Only your language choice is stored in your browser. The free host adds one technical cookie to block bots.</p>
+      <p data-i18n="footer.credits">Built with AI coding assistants (Claude Code and Codex). I reviewed and tested every line. No third-party assets.</p>
+    </div>
+  </footer>
+  <noscript>
+    <div class="container noscript">
+      <p lang="en">JavaScript is needed for language switching and for the contact form.</p>
+      <p lang="ru">Для переключения языка и формы связи нужен JavaScript.</p>
+      <p lang="kk">Тілді ауыстыру және байланыс формасы үшін JavaScript қажет.</p>
+    </div>
+  </noscript>
+  <script src="assets/js/translations-en.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>

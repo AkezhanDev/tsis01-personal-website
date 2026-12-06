@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>About — Akezhan Amanzhol</title>
+  <meta name="description" content="Education at KBTU, completed subjects, achievements, activities, languages, interests and plans of Akezhan Amanzhol.">
+  <script src="assets/js/boot.js"></script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="32" height="32"><span>Akezhan</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-i18n="nav.menu">Menu</button>
+      <div class="menu" id="site-menu">
+        <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+          <ul class="nav-list">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" aria-current="page" data-i18n="nav.about">About</a></li>
+            <li><a href="work.html" data-i18n="nav.work">Work</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">Қазақша</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="fragment" aria-hidden="true"></div>
+      <div class="container">
+        <h1 class="reveal" data-i18n="about.h1">About me</h1>
+        <p class="lead reveal" data-i18n="about.lead">An Information Systems student who already ships software to real users.</p>
+      </div>
+    </header>
+    <div class="section">
+      <div class="container grid">
+        <section class="card card-wide reveal" aria-labelledby="edu-h">
+          <h2 id="edu-h" data-i18n="about.edu.h">Education</h2>
+          <ol class="timeline">
+            <li>
+              <h3 data-i18n="about.edu.kbtu.t">Kazakh-British Technical University (KBTU)</h3>
+              <p class="meta" data-i18n="about.edu.kbtu.meta">BSc in Information Systems · September 2024 – May 2028 (expected) · Almaty</p>
+              <p data-i18n="about.edu.kbtu.p">I am in my third year of the Information Systems programme.</p>
+            </li>
+            <li>
+              <h3 data-i18n="about.edu.school.t">Secondary school</h3>
+              <p class="meta" data-i18n="about.edu.school.meta">Oskemen</p>
+            </li>
+          </ol>
+        </section>
+        <section class="card card-wide reveal" aria-labelledby="subj-h">
+          <h2 id="subj-h" data-i18n="about.subj.h">Completed subjects</h2>
+          <p class="meta" data-i18n="about.subj.intro">A selection from my first two years. Grades are not published.</p>
+          <ul class="list-desc">
+            <li><strong data-i18n="about.subj.prog.t">Programming Principles 1 and 2</strong> <span data-i18n="about.subj.prog.d">Programming from the ground up: control flow, functions, data structures and problem solving.</span></li>
+            <li><strong data-i18n="about.subj.oop.t">Object-Oriented Programming and Design</strong> <span data-i18n="about.subj.oop.d">Java and design patterns. Final project: a university management system with five roles.</span></li>
+            <li><strong data-i18n="about.subj.algo.t">Algorithms and Data Structures</strong> <span data-i18n="about.subj.algo.d">Sorting, searching, trees, graphs and reasoning about complexity.</span></li>
+            <li><strong data-i18n="about.subj.db.t">Databases</strong> <span data-i18n="about.subj.db.d">Relational modelling, normalisation and SQL.</span></li>
+            <li><strong data-i18n="about.subj.web.t">Web Development</strong> <span data-i18n="about.subj.web.d">HTML, CSS, JavaScript and server-side web frameworks.</span></li>
+            <li><strong data-i18n="about.subj.net.t">IT Infrastructure and Computer Networks</strong> <span data-i18n="about.subj.net.d">Network fundamentals practised in Cisco Packet Tracer (CCNA track).</span></li>
+            <li><strong data-i18n="about.subj.math.t">Mathematics for engineers</strong> <span data-i18n="about.subj.math.d">Calculus 1 and 2, Linear Algebra, Discrete Structures and Statistics.</span></li>
+            <li><strong data-i18n="about.subj.arch.t">Computer Architecture</strong> <span data-i18n="about.subj.arch.d">How a computer works below the code: processor, memory and instructions.</span></li>
+          </ul>
+        </section>
+        <section class="card reveal" aria-labelledby="ach-h">
+          <h2 id="ach-h" data-i18n="about.ach.h">Achievements</h2>
+          <ul>
+            <li data-i18n="about.ach.i1">Shipped SauAI Mic, a React Native app I built, to Google Play and the App Store (2026).</li>
+            <li data-i18n="about.ach.i2">Decentrathon 6.0 hackathon (October 2026): our AI Support Copilot reached 0.84 category accuracy against 0.64 for a single LLM.</li>
+            <li data-i18n="about.ach.i3">PulmoMonitor, my remote monitoring system for COPD patients, was piloted with a pulmonologist in Kazakhstan.</li>
+          </ul>
+        </section>
+        <section class="card reveal" aria-labelledby="extra-h">
+          <h2 id="extra-h" data-i18n="about.extra.h">Outside class</h2>
+          <ul>
+            <li data-i18n="about.extra.i1">Hackathons: Decentrathon 6.0 in a team of three.</li>
+            <li data-i18n="about.extra.i2">AI-assisted development: I work with Claude Code (skills, hooks, subagents) and spec-driven development with OpenSpec.</li>
+          </ul>
+        </section>
+        <section class="card reveal" aria-labelledby="lang-h">
+          <h2 id="lang-h" data-i18n="about.lang.h">Languages</h2>
+          <p data-i18n="about.lang.p">Kazakh and Russian are my native languages. My English is at B2 level, and I am starting Turkish at A1.</p>
+        </section>
+        <section class="card reveal" aria-labelledby="int-h">
+          <h2 id="int-h" data-i18n="about.int.h">Interests</h2>
+          <ul>
+            <li data-i18n="about.int.i1">Boxing</li>
+            <li data-i18n="about.int.i2">Finance, investing and business literacy</li>
+          </ul>
+        </section>
+        <section class="card reveal" aria-labelledby="plan-h">
+          <h2 id="plan-h" data-i18n="about.plan.h">Plans</h2>
+          <p data-i18n="about.plan.p">I want to keep growing as an engineer and, one day, build products and a business of my own.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.note">© 2026 Akezhan Amanzhol. Software Engineering coursework at KBTU.</p>
+      <p data-i18n="footer.privacy">Privacy: this site sets no cookies or trackers and loads nothing from other sites. Only your language choice is stored in your browser. The free host adds one technical cookie to block bots.</p>
+      <p data-i18n="footer.credits">Built with AI coding assistants (Claude Code and Codex). I reviewed and tested every line. No third-party assets.</p>
+    </div>
+  </footer>
+  <noscript>
+    <div class="container noscript">
+      <p lang="en">JavaScript is needed for language switching and for the contact form.</p>
+      <p lang="ru">Для переключения языка и формы связи нужен JavaScript.</p>
+      <p lang="kk">Тілді ауыстыру және байланыс формасы үшін JavaScript қажет.</p>
+    </div>
+  </noscript>
+  <script src="assets/js/translations-en.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="540" viewBox="0 0 540 540" role="img" aria-labelledby="title">
+  <title id="title">Akezhan — AA</title>
+  <defs>
+    <radialGradient id="navy">
+      <stop stop-color="#202b3e"/>
+      <stop offset="1" stop-color="#1d2739"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#e1e4e9"/>
+      <stop offset=".52" stop-color="#a7acb5"/>
+      <stop offset="1" stop-color="#636973"/>
+    </linearGradient>
+  </defs>
+  <circle cx="270" cy="270" r="266" fill="url(#navy)" stroke="url(#rim)" stroke-width="2"/>
+  <g fill="#fdfdfd">
+    <path d="M82 382 217 128 353 382H309L217 210 171 296H248L268 333H152L127 382Z"/>
+    <path d="M281 220 330 128 465 382H420L394 333H341L321 296H374L330 210 303 261Z"/>
+  </g>
+</svg>

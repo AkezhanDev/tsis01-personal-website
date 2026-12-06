@@ -1,0 +1,32 @@
+flowchart TD
+  Home["Home<br/>index.html"]
+  About["About<br/>about.html"]
+  Work["Work and projects<br/>work.html"]
+  Contact["Contact<br/>contact.html"]
+  NF["404<br/>404.html"]
+  Home --> About
+  Home --> Work
+  Home --> Contact
+  About --- Work
+  Work --- Contact
+  About --- Contact
+  Edu["Education"]
+  Subj["Completed subjects"]
+  Ach["Achievements"]
+  Extra["Outside class"]
+  Lang["Languages"]
+  Int["Interests"]
+  Plan["Plans"]
+  About --> Edu & Subj & Ach & Extra & Lang & Int & Plan
+  Now["Now: SauAI"]
+  Proj["Projects (6)"]
+  Stack["Stack"]
+  Work --> Now & Proj & Stack
+  Form["Contact form"]
+  Mail["Visitor's e-mail app"]
+  Links["GitHub, LinkedIn, Telegram"]
+  Contact --> Form --> Mail
+  Contact --> Links
+  NF -.-> Home
+  classDef page fill:#dbe4ff,stroke:#1d4ed8,color:#111;
+  class Home,About,Work,Contact,NF page;

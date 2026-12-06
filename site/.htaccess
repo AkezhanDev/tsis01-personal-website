@@ -1,0 +1,26 @@
+# Apache settings for InfinityFree (upload together with the other files).
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "no-referrer"
+  Header set X-Frame-Options "DENY"
+</IfModule>
+
+# Assets are not fingerprinted, so keep the cache short (1 day) to avoid stale text after an update.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType text/javascript "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType image/svg+xml "access plus 1 day"
+  # pages: the host default is 30 days, which would hide an update; make browsers re-check every time (ETag)
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

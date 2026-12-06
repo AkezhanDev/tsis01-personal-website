@@ -1,0 +1,19 @@
+{
+  "name": "akezhan-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website (KK / RU / EN) for Software Engineering TSIS #01",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "check:deploy": "node scripts/check.mjs --deploy",
+    "serve": "node scripts/serve.mjs",
+    "test": "npm run check && playwright test",
+    "test:engines": "npm run check && ENGINES=all playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.50.0"
+  }
+}

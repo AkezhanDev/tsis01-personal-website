@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Work and projects — Akezhan Amanzhol</title>
+  <meta name="description" content="Voice AI work at SauAI and projects of Akezhan Amanzhol: PulmoMonitor, AI Support Copilot and university projects.">
+  <script src="assets/js/boot.js"></script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="work">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="32" height="32"><span>Akezhan</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-i18n="nav.menu">Menu</button>
+      <div class="menu" id="site-menu">
+        <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+          <ul class="nav-list">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="work.html" aria-current="page" data-i18n="nav.work">Work</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">Қазақша</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="fragment" aria-hidden="true"></div>
+      <div class="container">
+        <h1 class="reveal" data-i18n="work.h1">Work and projects</h1>
+        <p class="lead reveal" data-i18n="work.lead">What I build at work and on my own. Work code is private; public projects have links.</p>
+      </div>
+    </header>
+    <div class="section">
+      <div class="container grid">
+        <section class="card card-wide reveal" aria-labelledby="now-h">
+          <h2 id="now-h" data-i18n="work.now.h">Now</h2>
+          <h3 data-i18n="work.job.t">Full-Stack &amp; AI Engineer · SauAI</h3>
+          <p class="meta" data-i18n="work.job.meta">June 2026 – present · remote, Almaty</p>
+          <p data-i18n="work.job.p1">SauAI is a clinical AI platform for doctors. I build real-time voice AI agents with LiveKit Agents, OpenAI and ElevenLabs.</p>
+          <p data-i18n="work.job.p2">I built and shipped SauAI Mic, a React Native (Expo) app that turns a doctor’s phone into a microphone for the visit.</p>
+          <p class="links"><a href="https://play.google.com/store/apps/details?id=ai.getsau.mic" rel="noopener noreferrer">Google Play</a> <a href="https://apps.apple.com/kz/app/sauai-mic/id6815822787" rel="noopener noreferrer">App Store</a></p>
+        </section>
+        <section class="card card-wide reveal" aria-labelledby="proj-h">
+          <h2 id="proj-h" data-i18n="work.proj.h">Projects</h2>
+          <ul class="projects">
+            <li class="project">
+              <h3 data-i18n="work.pulmo.t">PulmoMonitor</h3>
+              <p class="meta" data-i18n="work.pulmo.meta">June – November 2026 · TypeScript, Express, PostgreSQL, React, Expo</p>
+              <p data-i18n="work.pulmo.p">Remote monitoring for COPD patients, piloted with a pulmonologist: a patient app, a clinician portal and an admin console. Server-side risk scoring (SpO2 and the mMRC dyspnoea scale) alerts the doctor automatically.</p>
+              <p class="links"><a href="https://pulmomonitor.onrender.com" rel="noopener noreferrer" data-i18n="work.link.live">Open the live site</a></p>
+            </li>
+            <li class="project">
+              <h3 data-i18n="work.copilot.t">AI Support Copilot</h3>
+              <p class="meta" data-i18n="work.copilot.meta">Decentrathon 6.0 hackathon · October 2026 · Python, FastAPI, RAG</p>
+              <p data-i18n="work.copilot.p">An LLM copilot for game-support tickets, built in a team of three: category, priority, escalation flag and a reply draft in six languages that cites the exact rule. I built the retrieval, generation and guardrail core. Category accuracy 0.84 against 0.64 for a single LLM, under $0.001 per ticket.</p>
+            </li>
+            <li class="project">
+              <h3 data-i18n="work.elp.t">English Learning Platform</h3>
+              <p class="meta" data-i18n="work.elp.meta">Spring 2026 · Angular, Django REST Framework, JWT</p>
+              <p data-i18n="work.elp.p">A role-based learning platform built in a team of three: enrolment approval, video lessons, quizzes, assignments with teacher review and progress tracking.</p>
+              <p class="links"><a href="https://github.com/AkezhanDev/EnglishLearningPlatform" rel="noopener noreferrer" data-i18n="work.link.code">Source code on GitHub</a></p>
+            </li>
+            <li class="project">
+              <h3 data-i18n="work.oop.t">University management system</h3>
+              <p class="meta" data-i18n="work.oop.meta">OOP final project · Java</p>
+              <p data-i18n="work.oop.p">Five roles with registration and grading workflows, built on the Singleton, Factory, Observer, Strategy and Decorator patterns.</p>
+              <p class="links"><a href="https://github.com/AkezhanDev/oop-final-project" rel="noopener noreferrer" data-i18n="work.link.code">Source code on GitHub</a></p>
+            </li>
+            <li class="project">
+              <h3 data-i18n="work.mfi.t">Microfinance information system</h3>
+              <p class="meta" data-i18n="work.mfi.meta">University team project · 2026 · React, Django, PostgreSQL</p>
+              <p data-i18n="work.mfi.p">An information system for a microfinance organisation, built as a team course project.</p>
+              <p class="links"><a href="https://github.com/AkezhanDev/microfinance-is" rel="noopener noreferrer" data-i18n="work.link.code">Source code on GitHub</a></p>
+            </li>
+            <li class="project">
+              <h3 data-i18n="work.site.t">This website</h3>
+              <p class="meta" data-i18n="work.site.meta">Software Engineering coursework · 2026 · HTML, CSS, JavaScript</p>
+              <p data-i18n="work.site.p">A personal website in three languages, built through a documented AI-assisted workflow: requirements, design, automated tests and deployment.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="card card-wide reveal" aria-labelledby="stack-h">
+          <h2 id="stack-h" data-i18n="work.stack.h">Stack</h2>
+          <p data-i18n="work.stack.p">Python, TypeScript, JavaScript, SQL, Java · LiveKit Agents, OpenAI API, ElevenLabs, RAG · React, React Native (Expo), Angular · FastAPI, Node.js, Django REST Framework, PostgreSQL · Docker, Render, Git</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.note">© 2026 Akezhan Amanzhol. Software Engineering coursework at KBTU.</p>
+      <p data-i18n="footer.privacy">Privacy: this site sets no cookies or trackers and loads nothing from other sites. Only your language choice is stored in your browser. The free host adds one technical cookie to block bots.</p>
+      <p data-i18n="footer.credits">Built with AI coding assistants (Claude Code and Codex). I reviewed and tested every line. No third-party assets.</p>
+    </div>
+  </footer>
+  <noscript>
+    <div class="container noscript">
+      <p lang="en">JavaScript is needed for language switching and for the contact form.</p>
+      <p lang="ru">Для переключения языка и формы связи нужен JavaScript.</p>
+      <p lang="kk">Тілді ауыстыру және байланыс формасы үшін JavaScript қажет.</p>
+    </div>
+  </noscript>
+  <script src="assets/js/translations-en.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

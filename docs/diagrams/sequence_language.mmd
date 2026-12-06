@@ -1,0 +1,25 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant Boot as boot.js (head)
+  participant Site as site.js
+  participant Tr as translations-xx.js
+  participant LS as localStorage
+  V->>B: open about.html
+  B->>Boot: run before first paint
+  Boot->>LS: read site-lang (may be empty)
+  Boot->>Boot: choose lang = ?lang, else stored, else browser, else en
+  Boot->>B: set html lang, hide body if lang is not en
+  B->>Site: run at end of body (English texts already loaded)
+  Site->>Tr: load translations-ru.js or -kk.js if lang is not en
+  Tr-->>Site: texts loaded
+  Site->>B: fill data-i18n nodes, title, description, aria-pressed
+  Site->>B: show body
+  V->>B: click "Қазақша"
+  B->>Site: click handler
+  Site->>LS: write site-lang = kk at once (explicit choice)
+  Site->>Tr: load translations-kk.js if not loaded yet
+  Tr-->>Site: texts loaded
+  Site->>B: update page text and html lang
+  Site-->>B: dispatch site:languagechange
+  Note over B: contact.js re-renders form messages in kk
